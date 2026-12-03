@@ -16,4 +16,9 @@ El meu viatge
    
  IMAP sincronitza els correus directament amb el servidor: si llegeixes, mous o esborres un missatge en un dispositiu, el canvi es reflecteix a tots els altres. En canvi, POP3 descarrega els correus al dispositiu local i, per defecte, els esborra del servidor, de manera que només els pots consultar des d'aquell equip i sense sincronització de carpetes
 
- 4. Configuració a Gmail 
+ 4. Configuració a Gmail
+ 5. <img width="1920" height="1080" alt="Captura desde 2026-12-03 12-06-50" src="https://github.com/user-attachments/assets/dc8b87d7-5871-4d6d-9c33-6dd7f02d912b" />
+ <img width="1920" height="1080" alt="Captura desde 2026-12-03 12-08-16" src="https://github.com/user-attachments/assets/45351032-6021-4075-9eca-be5674b0c5a7" />
+
+
+
