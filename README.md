@@ -23,8 +23,12 @@ El meu viatge
 2. Filtre: Publicitat
 3. <img width="1920" height="1080" alt="Captura desde 2026-12-03 12-10-38" src="https://github.com/user-attachments/assets/d17c901a-e7b1-478b-8cbb-61ada10e3ac1" />
 4. <img width="1920" height="1080" alt="Captura desde 2026-12-03 12-11-32" src="https://github.com/user-attachments/assets/470c6ea2-7c69-427d-b3e2-850f31e23d43" />
-3. Filtre: Professor 1 Ruben Arroyo
+3. Filtre: Professor1 Ruben Arroyo
 4. <img width="1920" height="1080" alt="Captura desde 2026-12-03 12-15-59" src="https://github.com/user-attachments/assets/168be687-dfff-45ed-8226-e2ad03923fe1" />
 5. <img width="1920" height="1080" alt="Captura desde 2026-12-03 12-16-14" src="https://github.com/user-attachments/assets/a11e73dc-17ce-46ae-8e45-a327faa8253e" />
+4. Filtre: Professor2 Caridad Castillo
+5. <img width="1920" height="1080" alt="Captura desde 2026-12-03 12-19-31" src="https://github.com/user-attachments/assets/28fef2c2-b53f-4915-830c-e6fd1023a1c1" />
+6. <img width="1920" height="1080" alt="Captura desde 2026-12-03 12-19-40" src="https://github.com/user-attachments/assets/10e784c0-3715-4a5a-b87f-fe5dc9afaa97" />
+
 
 
