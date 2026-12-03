@@ -29,6 +29,10 @@ El meu viatge
 4. Filtre: Professor2 Caridad Castillo
 5. <img width="1920" height="1080" alt="Captura desde 2026-12-03 12-19-31" src="https://github.com/user-attachments/assets/28fef2c2-b53f-4915-830c-e6fd1023a1c1" />
 6. <img width="1920" height="1080" alt="Captura desde 2026-12-03 12-19-40" src="https://github.com/user-attachments/assets/10e784c0-3715-4a5a-b87f-fe5dc9afaa97" />
+  5. Filtre: Company: Izan medina
+  6. <img width="1920" height="1080" alt="Captura desde 2026-12-03 12-22-43" src="https://github.com/user-attachments/assets/8f583bbb-b946-4395-a0f7-9233c04708be" />
+  7. <img width="1920" height="1080" alt="Captura desde 2026-12-03 12-23-16" src="https://github.com/user-attachments/assets/70b458cc-805a-46ed-ac61-2b0aa681d8cb" />
+
 
 
 
