@@ -17,9 +17,10 @@ El meu viatge
  IMAP sincronitza els correus directament amb el servidor: si llegeixes, mous o esborres un missatge en un dispositiu, el canvi es reflecteix a tots els altres. En canvi, POP3 descarrega els correus al dispositiu local i, per defecte, els esborra del servidor, de manera que només els pots consultar des d'aquell equip i sense sincronització de carpetes
 
  4. Configuració a Gmail
- 5. Filtre: Institut
- 6.  <img width="1920" height="1080" alt="Captura desde 2026-12-03 12-06-50" src="https://github.com/user-attachments/assets/dc8b87d7-5871-4d6d-9c33-6dd7f02d912b" />
- 7. <img width="1920" height="1080" alt="Captura desde 2026-12-03 12-08-16" src="https://github.com/user-attachments/assets/45351032-6021-4075-9eca-be5674b0c5a7" />
-
-
+ 1. Filtre: Institut
+ 2.  <img width="1920" height="1080" alt="Captura desde 2026-12-03 12-06-50" src="https://github.com/user-attachments/assets/dc8b87d7-5871-4d6d-9c33-6dd7f02d912b" />
+ 3. <img width="1920" height="1080" alt="Captura desde 2026-12-03 12-08-16" src="https://github.com/user-attachments/assets/45351032-6021-4075-9eca-be5674b0c5a7" />
+2. Filtre: Publicitat
+3. <img width="1920" height="1080" alt="Captura desde 2026-12-03 12-10-38" src="https://github.com/user-attachments/assets/d17c901a-e7b1-478b-8cbb-61ada10e3ac1" />
+4. <img width="1920" height="1080" alt="Captura desde 2026-12-03 12-11-32" src="https://github.com/user-attachments/assets/470c6ea2-7c69-427d-b3e2-850f31e23d43" />
 
