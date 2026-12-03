@@ -32,6 +32,10 @@ El meu viatge
   5. Filtre: Company: Izan medina
   6. <img width="1920" height="1080" alt="Captura desde 2026-12-03 12-22-43" src="https://github.com/user-attachments/assets/8f583bbb-b946-4395-a0f7-9233c04708be" />
   7. <img width="1920" height="1080" alt="Captura desde 2026-12-03 12-23-16" src="https://github.com/user-attachments/assets/70b458cc-805a-46ed-ac61-2b0aa681d8cb" />
+  
+  Respota automatica:
+  <img width="1920" height="1080" alt="Captura desde 2026-12-03 12-26-36" src="https://github.com/user-attachments/assets/1e0c5727-e362-4c12-996d-67866e69fbf0" />
+
 
 
 
