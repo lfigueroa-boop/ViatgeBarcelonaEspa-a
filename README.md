@@ -38,7 +38,11 @@ El meu viatge
 
   ### 2. Comprovar l'accés i capçaleres
   1. <img width="1920" height="1080" alt="Captura desde 2026-12-04 13-16-31" src="https://github.com/user-attachments/assets/0a7e90b5-c229-4cf9-a3ba-343412cff429" />
-  2. <img width="1920" height="1080" alt="imagen" src="https://github.com/user-attachments/assets/3f4a4801-6bd4-4ec6-b92b-9384c0773139" />
+  2. 
+Servei	Servidor	Port	Seguretat / Xifratge
+IMAP (Correu entrant)	://gmail.com	993	SSL/TLS
+SMTP (Correu sortint)	://gmail.com	465 (o 587)	SSL/TLS (o STARTTLS)
+
 
 
 
