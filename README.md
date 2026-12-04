@@ -58,7 +58,7 @@ En la captura del **Missatge original** enviat des de `lfigueroa@elpuig.xeill.ne
 * **DKIM (DomainKeys Identified Mail):** Afegeix una signatura criptogràfica que assegura que el contingut del missatge (*«Soc del Puig, Com estàs??»*) no ha estat alterat durant el trànsit.
 * **DMARC:** Defineix la política que ha d'aplicar el servidor receptor si el missatge no supera les validacions d'SPF o DKIM (marcar-lo com a correu brossa o rebutjar-lo).
 
-*Nota: Com que l'enviament s'ha fet internament dins del mateix domini de Google Workspace (`@elpuig.xeill.net`), la taula resum mostra directament l'identificador i l'entrega immediata sense desplegar els estats externs de PASS.*
+
 
 
 
