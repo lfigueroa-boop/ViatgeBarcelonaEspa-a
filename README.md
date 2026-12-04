@@ -38,12 +38,20 @@ El meu viatge
 
   ### 2. Comprovar l'accés i capçaleres
   1. <img width="1920" height="1080" alt="Captura desde 2026-12-04 13-16-31" src="https://github.com/user-attachments/assets/0a7e90b5-c229-4cf9-a3ba-343412cff429" />
+  
   2.  Paràmetres de configuració IMAP i SMTP
-
 | Servei | Servidor | Port | Seguretat / Xifratge |
 | :--- | :--- | :--- | :--- |
 | **IMAP** (Correu entrant) | `://gmail.com` | `993` | SSL/TLS |
 | **SMTP** (Correu sortint) | `://gmail.com` | `465` (o `587`) | SSL/TLS (o STARTTLS) |
+
+3. Comprovació del minssatge del meu company
+4. <img width="1920" height="1080" alt="imagen" src="https://github.com/user-attachments/assets/69c33785-bf11-4313-8c1f-7edc121510eb" />
+5. <img width="1920" height="1080" alt="Captura desde 2026-12-04 13-26-24" src="https://github.com/user-attachments/assets/909f972b-a0ee-409c-b3e7-b17719a9929e" />
+
+
+
+
 
 
 
