@@ -90,6 +90,7 @@ https://docs.google.com/spreadsheets/d/19eeFv5lkpV3PMfI79AxhZjVJ338wIm7GCbUuTX8_
 ### Comparteix amb un company: 
 <img width="1920" height="1080" alt="Captura desde 2026-12-04 14-13-20" src="https://github.com/user-attachments/assets/cb46e6f9-af49-43e6-ab3e-f0ccfc6d98a9" />
 
+### 4. Permisos i proves
 
 
 
