@@ -85,9 +85,9 @@ https://docs.google.com/spreadsheets/d/19eeFv5lkpV3PMfI79AxhZjVJ338wIm7GCbUuTX8_
 
 7. ### Activitats:
 <img width="1920" height="1080" alt="Captura desde 2026-12-04 14-07-20" src="https://github.com/user-attachments/assets/d0bae8d1-f2b8-452e-acad-8bd1dc78bb12" />
-8. ### Presentació
+### Presentació
 <img width="1920" height="1080" alt="Captura desde 2026-12-04 14-12-19" src="https://github.com/user-attachments/assets/4d19ed05-ad2d-47d3-9f7e-a0f5ec1776d5" />
-9. ### Comparteix amb un company: 
+### Comparteix amb un company: 
 <img width="1920" height="1080" alt="Captura desde 2026-12-04 14-13-20" src="https://github.com/user-attachments/assets/cb46e6f9-af49-43e6-ab3e-f0ccfc6d98a9" />
 
 
