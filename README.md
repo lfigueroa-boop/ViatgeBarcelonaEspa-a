@@ -99,6 +99,28 @@ https://docs.google.com/spreadsheets/d/19eeFv5lkpV3PMfI79AxhZjVJ338wIm7GCbUuTX8_
 
 ### Verificació meva de dos pass
 <img width="1920" height="1080" alt="Captura desde 2026-12-04 14-19-50" src="https://github.com/user-attachments/assets/36efb5fd-2397-4a36-a9e4-7afe9e989424" />
+### Llista de proves del calendari i del viatge (mínim 10 files)
+
+| # | Prova realitzada | Acció / Entrada | Resultat esperat | Resultat obtingut | Estat |
+| :-: | :--- | :--- | :--- | :--- | :-: |
+| 1 | **Creació del calendari** | Crear un calendari nou amb el nom `CALENDARI_LUIS_FIGUEROA` | El calendari apareix a la llista de *Els meus calendaris* | Calendari creat i visible correctament | OK |
+| 2 | **Esdeveniments dels 7 dies** | Crear un esdeveniment per a cada dia del viatge amb lloc i activitats | Es mostren els 7 dies consecutius amb la ubicació de Barcelona | Tots els dies planificats amb lloc i descripció | OK |
+| 3 | **Esdeveniment repetit** | Configurar un esdeveniment diari (esmorzar) amb data de finalització | Es repeteix cada dia del viatge i s'atura l'últim dia | Repetició configurada amb data de fi correcta | OK |
+| 4 | **Convidat i resposta** | Afegir `medinaizan@elpuig.xeill.net` com a convidat a un esdeveniment | El company rep la invitació i l'accepta (*Sí*) | Apareix el tic verd de confirmació del company | OK |
+| 5 | **Recordatori / Notificació** | Afegir una notificació de 30 minuts abans a un esdeveniment | El sistema programa l'avís abans de l'hora d'inici | Recordatori desat i visible a l'esdeveniment | OK |
+| 6 | **Llista de tasques (Tasks)** | Crear tasques de reserves amb data límit a Google Tasks | Les tasques apareixen amb la data de venciment al calendari | Llista de reserves creada i sincronitzada | OK |
+| 7 | **Permisos del calendari** | Compartir el calendari amb `medinaizan@elpuig.xeill.net` | El company pot veure tots els detalls des del seu compte | El company visualitza els esdeveniments i detalls | OK |
+| 8 | **Permisos del pressupost** | Compartir el full de càlcul amb el professorat en mode *Lector* | El professorat pot veure el full però no modificar-lo | Permís de només lectura verificat i net | OK |
+| 9 | **Ruta a Google Maps** | Dibuixar la ruta de 7 parades per Barcelona tornant a La Barceloneta | Ruta completa d'anada i tornada accessible per enllaç | Mapa creat amb les 7 parades i tornada al punt d'inici | OK |
+| 10 | **Verificació en dues passes** | Revisar l'apartat *Seguretat* del compte de Google | La verificació en dos passos apareix com a *Activada* | Seguretat del compte verificada | OK |
+
+### Diferència entre compartir amb «qualsevol que tingui l'enllaç» i amb persones concretes
+
+* **Qualsevol que tingui l'enllaç:** Permet que qualsevol persona a Internet que rebi la URL pugui accedir al document sense necessitat d'iniciar sessió amb un compte de Google. Això facilita la difusió ràpida, però redueix el control i la privacitat de les dades.
+* **Persones concretes:** Restringeix l'accés únicament als comptes de correu electrònic autoritzats explícitament, obligant a iniciar sessió i permetent assignar permisos individuals (lector, comentador o editor).
+
+**Opció escollida i motiu:** He triat compartir-ho amb **persones concretes** (el professorat com a *Lector* al full de càlcul i el company amb permís de *veure tots els detalls* al calendari) perquè és l'opció més segura, protegeix la privacitat del projecte i garanteix que ningú aliè pugui modificar o veure la informació sense autorització.
+
 
 
 
