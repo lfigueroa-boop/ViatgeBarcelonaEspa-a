@@ -76,6 +76,10 @@ En la captura del **Missatge original** enviat des de `lfigueroa@elpuig.xeill.ne
 
 3. ### Viatge
 4. https://www.google.com/maps/dir/La+Barceloneta,+Ciutat+Vella,+Barcelona/Bas%C3%ADlica+de+la+Sagrada+Fam%C3%ADlia,+Carrer+de+Mallorca,+401,+Eixample,+08013+Barcelona/Gran+Clariana,+Pla%C3%A7a+de+les+Gl%C3%B2ries+Catalanes,+Sant+Mart%C3%AD,+08013+Barcelona/Pla%C3%A7a+de+Catalunya,+Eixample,+08002+Barcelona/Espanya,+Sants-Montju%C3%AFc,+08004+Barcelona/Barri+Gotic,+Ciutat+Vella,+Barcelona/La+Barceloneta,+Ciutat+Vella,+Barcelona/@41.389963,2.1599642,7097m/data=!3m2!1e3!5s0x12a4a2785470bb25:0xee045a3a00264781!4m44!4m43!1m5!1m1!1s0x12a4a30709605c93:0x2600fae14082f052!2m2!1d2.1896957!2d41.3801061!1m5!1m1!1s0x12a4a2dcd83dfb93:0x9bd8aac21bc3c950!2m2!1d2.1743558!2d41.4036299!1m5!1m1!1s0x12a4a30e8caddced:0x3e09b08edaf86df1!2m2!1d2.1858157!2d41.4040612!1m5!1m1!1s0x12a4a2f1602b4819:0x1eecc2af1c60d64b!2m2!1d2.1700471!2d41.3870154!1m5!1m1!1s0x12a4a279143ddfff:0xb71b60eb075c68c3!2m2!1d2.1484676!2d41.3745179!1m5!1m1!1s0x12a4a2f8901e0681:0xb7e57ec538cda7af!2m2!1d2.1773052!2d41.3819247!1m5!1m1!1s0x12a4a30709605c93:0x2600fae14082f052!2m2!1d2.1896957!2d41.3801061!3e0?entry=ttu&g_ep=EgoyMDI2MTIwMS4wIKXMDSoASAFQAw%3D%3D
+5. 
+captura de la meva ruta
+<img width="1920" height="1080" alt="Captura desde 2026-12-04 13-51-52" src="https://github.com/user-attachments/assets/98f9ae8f-daa5-4540-9fd6-eee5b6d76707" />
+
 
 
 
