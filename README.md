@@ -38,7 +38,7 @@ El meu viatge
 
   ### 2. Comprovar l'accés i capçaleres
   1. <img width="1920" height="1080" alt="Captura desde 2026-12-04 13-16-31" src="https://github.com/user-attachments/assets/0a7e90b5-c229-4cf9-a3ba-343412cff429" />
-  2. ### Paràmetres de configuració IMAP i SMTP
+  2.  Paràmetres de configuració IMAP i SMTP
 
 | Servei | Servidor | Port | Seguretat / Xifratge |
 | :--- | :--- | :--- | :--- |
