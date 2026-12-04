@@ -49,7 +49,8 @@ El meu viatge
 4. <img width="1486" height="834" alt="Captura desde 2026-12-04 13-28-13" src="https://github.com/user-attachments/assets/ae30d05a-d90e-485e-81b4-5d0df0068590" />
 5. <img width="1920" height="1080" alt="Captura desde 2026-12-04 13-26-24" src="https://github.com/user-attachments/assets/909f972b-a0ee-409c-b3e7-b17719a9929e" />
 6. comprovaicó i resposta:<img width="1920" height="1080" alt="Captura desde 2026-12-04 13-30-58" src="https://github.com/user-attachments/assets/4d184159-4718-46e0-8394-09509fbc2cd4" />
-7. Minssatge original: ### Explicació de les capçaleres: SPF, DKIM i DMARC
+7. Minssatge original:
+8. ### Explicació de les capçaleres: SPF, DKIM i DMARC
 
 * **SPF (Sender Policy Framework):** Comprova que el servidor des d'on s'ha enviat el correu té permís oficial del domini remitent (`elpuig.xeill.net`) per enviar missatges, evitant així la suplantació d'identitat.
 * **DKIM (DomainKeys Identified Mail):** Afegeix una signatura digital xifrada al correu per garantir que el contingut no ha estat modificat ni manipulat pel camí.
