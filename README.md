@@ -97,6 +97,9 @@ https://docs.google.com/spreadsheets/d/19eeFv5lkpV3PMfI79AxhZjVJ338wIm7GCbUuTX8_
 ### Comprovació amb un comapny
 <img width="1920" height="1080" alt="Captura desde 2026-12-04 14-18-21" src="https://github.com/user-attachments/assets/f25c59da-ca8b-4a7f-ba2a-f072daff70b1" />
 
+### Verificació meva de dos pass
+<img width="1920" height="1080" alt="Captura desde 2026-12-04 14-19-50" src="https://github.com/user-attachments/assets/36efb5fd-2397-4a36-a9e4-7afe9e989424" />
+
 
 
 
