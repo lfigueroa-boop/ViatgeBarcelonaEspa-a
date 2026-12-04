@@ -80,13 +80,15 @@ En la captura del **Missatge original** enviat des de `lfigueroa@elpuig.xeill.ne
 <img width="1920" height="1080" alt="Captura desde 2026-12-04 13-51-52" src="https://github.com/user-attachments/assets/98f9ae8f-daa5-4540-9fd6-eee5b6d76707" />
 El meu pressupost:
 https://docs.google.com/spreadsheets/d/19eeFv5lkpV3PMfI79AxhZjVJ338wIm7GCbUuTX8_sC0/edit?usp=sharing
-### Creació del calendar:
+6. ### Creació del calendar:
 <img width="1920" height="1080" alt="Captura desde 2026-12-04 14-07-36" src="https://github.com/user-attachments/assets/a139385c-b40a-4dfe-a6fd-da6e074e5256" />
 
-### Activitats:
+7. ### Activitats:
 <img width="1920" height="1080" alt="Captura desde 2026-12-04 14-07-20" src="https://github.com/user-attachments/assets/d0bae8d1-f2b8-452e-acad-8bd1dc78bb12" />
-### Presentació
+8. ### Presentació
 <img width="1920" height="1080" alt="Captura desde 2026-12-04 14-12-19" src="https://github.com/user-attachments/assets/4d19ed05-ad2d-47d3-9f7e-a0f5ec1776d5" />
+9. ### Comparteix amb un company: 
+<img width="1920" height="1080" alt="Captura desde 2026-12-04 14-13-20" src="https://github.com/user-attachments/assets/cb46e6f9-af49-43e6-ab3e-f0ccfc6d98a9" />
 
 
 
