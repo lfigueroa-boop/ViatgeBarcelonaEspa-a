@@ -59,7 +59,7 @@ En la captura del **Missatge original** enviat des de `lfigueroa@elpuig.xeill.ne
 * **DMARC:** Defineix la política que ha d'aplicar el servidor receptor si el missatge no supera les validacions d'SPF o DKIM (marcar-lo com a correu brossa o rebutjar-lo)
 
 ### Llista de proves
-### 5. Llista de proves del correu (mínim 10 files)
+### Llista de proves del correu
 
 | # | Prova realitzada | Acció / Entrada | Resultat esperat | Resultat obtingut | Estat |
 | :-: | :--- | :--- | :--- | :--- | :-: |
