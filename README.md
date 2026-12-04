@@ -49,14 +49,30 @@ El meu viatge
 4. <img width="1486" height="834" alt="Captura desde 2026-12-04 13-28-13" src="https://github.com/user-attachments/assets/ae30d05a-d90e-485e-81b4-5d0df0068590" />
 5. <img width="1920" height="1080" alt="Captura desde 2026-12-04 13-26-24" src="https://github.com/user-attachments/assets/909f972b-a0ee-409c-b3e7-b17719a9929e" />
 6. comprovaicó i resposta:<img width="1920" height="1080" alt="Captura desde 2026-12-04 13-30-58" src="https://github.com/user-attachments/assets/4d184159-4718-46e0-8394-09509fbc2cd4" />
-7. Minssatge original:
+7. ### Minssatge original
 ### Explicació de les capçaleres (SPF, DKIM i DMARC)
 
 En la captura del **Missatge original** enviat des de `lfigueroa@elpuig.xeill.net` cap a `medinaizan@elpuig.xeill.net`, s'analitzen els tres protocols d'autenticació que garanteixen la seguretat del correu:
 
 * **SPF (Sender Policy Framework):** Verifica que el servidor utilitzat per enviar el missatge està autoritzat oficialment pel domini `elpuig.xeill.net`, evitant la suplantació d'identitat.
 * **DKIM (DomainKeys Identified Mail):** Afegeix una signatura criptogràfica que assegura que el contingut del missatge (*«Soc del Puig, Com estàs??»*) no ha estat alterat durant el trànsit.
-* **DMARC:** Defineix la política que ha d'aplicar el servidor receptor si el missatge no supera les validacions d'SPF o DKIM (marcar-lo com a correu brossa o rebutjar-lo).
+* **DMARC:** Defineix la política que ha d'aplicar el servidor receptor si el missatge no supera les validacions d'SPF o DKIM (marcar-lo com a correu brossa o rebutjar-lo)
+
+### Llista de proves
+### 5. Llista de proves del correu (mínim 10 files)
+
+| # | Prova realitzada | Acció / Entrada | Resultat esperat | Resultat obtingut | Estat |
+| :-: | :--- | :--- | :--- | :--- | :-: |
+| 1 | **Accés IMAP** | Revisar *Configuració > Reenviament i correu POP/IMAP* | L'accés IMAP apareix activat per al domini `elpuig.xeill.net` | Actiu per defecte al compte educatiu | OK |
+| 2 | **Etiqueta `institut`** | Crear l'etiqueta `institut` i assignar-li el color verd | L'etiqueta es mostra a la barra lateral esquerra en color verd | Etiqueta creada i visible en verd | OK |
+| 3 | **Filtre 1 (`puig`)** | Rebre un correu de `lfigueroa@elpuig.xeill.net` amb la paraula `puig` | S'aplica automàticament l'etiqueta verda `institut` | El missatge arriba amb l'etiqueta `institut` | OK |
+| 4 | **Filtre 2 (`publicitat`)** | Rebre un correu que contingui la paraula `publicitat` | Omet la safata d'entrada i es mou a `Promocions` | Arxivat fora de *Rebuts* i classificat a `Promocions` | OK |
+| 5 | **Filtre 3 (Professor 1)** | Rebre un correu del primer professor configurat al filtre | Es marca automàticament amb l'indicador d'important | Marcat com a important sense intervenció manual | OK |
+| 6 | **Filtre 4 (Professor 2)** | Rebre un correu del segon professor configurat al filtre | Es marca automàticament amb l'indicador d'important | Marcat com a important sense intervenció manual | OK |
+| 7 | **Filtre 5 (Personalitzat)** | Rebre un correu que compleixi el cinquè criteri configurat | S'aplica l'acció configurada al cinquè filtre | El filtre s'executa correctament | OK |
+| 8 | **Enviament entre sessions** | Enviar missatge des de `lfigueroa@elpuig.xeill.net` a `medinaizan@elpuig.xeill.net` | El missatge arriba al compte destí en segons | Lliurat correctament a la safata d'entrada | OK |
+| 9 | **Resposta i vacances** | Respondre el missatge des de `medinaizan@elpuig.xeill.net` | Arriba la resposta manual i l'automàtica (`Estic de vacances!`) | El company rep la resposta i el missatge de vacances | OK |
+| 10 | **Capçaleres originals** | Obrir *Mostra l'original* al correu rebut | Es visualitza l'ID del missatge, remitent, destinatari i codi | Dades tècniques i protocols SPF/DKIM/DMARC verificats | OK |
 
 
 
