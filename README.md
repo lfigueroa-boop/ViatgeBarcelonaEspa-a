@@ -91,6 +91,13 @@ https://docs.google.com/spreadsheets/d/19eeFv5lkpV3PMfI79AxhZjVJ338wIm7GCbUuTX8_
 <img width="1920" height="1080" alt="Captura desde 2026-12-04 14-13-20" src="https://github.com/user-attachments/assets/cb46e6f9-af49-43e6-ab3e-f0ccfc6d98a9" />
 
 ### 4. Permisos i proves
+### Comprovació full de calcul
+<img width="1920" height="1080" alt="Captura desde 2026-12-04 14-16-57" src="https://github.com/user-attachments/assets/bdabae82-ed0e-4253-9d82-dd7cf432d9ed" />
+
+### Comprovació amb un comapny
+<img width="1920" height="1080" alt="Captura desde 2026-12-04 14-18-21" src="https://github.com/user-attachments/assets/f25c59da-ca8b-4a7f-ba2a-f072daff70b1" />
+
+
 
 
 
